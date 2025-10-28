@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account - BookMyShow Clone</title>
+    <link rel="stylesheet" href="../css/account/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Veer Cinema</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="booking.html">Book Tickets</a></li>
+                <li><a href="account.html">Account</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="account-container">
+            <aside class="account-sidebar">
+                <div class="user-profile">
+                    <img src="https://via.placeholder.com/100x100" alt="User Avatar">
+                    <h3>John Doe</h3>
+                    <p>john.doe@example.com</p>
+                </div>
+                <nav class="account-nav">
+                    <ul>
+                        <li><a href="#profile" class="active">Profile</a></li>
+                        <li><a href="#bookings">My Bookings</a></li>
+                        <li><a href="#favorites">Favorites</a></li>
+                        <li><a href="#settings">Settings</a></li>
+                        <li><a href="about.html">About Veer</a></li>
+                        <li><a href="#logout">Logout</a></li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <section class="account-content">
+                <div id="profile" class="content-section active">
+                    <h2>My Profile</h2>
+                    <form class="profile-form">
+                        <div class="form-group">
+                            <label for="first-name">First Name</label>
+                            <input type="text" id="first-name" value="John">
+                        </div>
+                        <div class="form-group">
+                            <label for="last-name">Last Name</label>
+                            <input type="text" id="last-name" value="Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" value="john.doe@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" value="+91 9876543210">
+                        </div>
+                        <button type="submit" class="save-btn">Save Changes</button>
+                    </form>
+                </div>
+
+                <div id="bookings" class="content-section">
+                    <h2>My Bookings</h2>
+                    <div class="booking-history">
+                        <div class="booking-item">
+                            <div class="booking-details">
+                                <h3>Movie Title 1</h3>
+                                <p>Theater: PVR Cinemas</p>
+                                <p>Date: 15 Dec 2023 | Time: 8:30 PM</p>
+                                <p>Seats: A1, A2</p>
+                            </div>
+                            <div class="booking-actions">
+                                <button class="download-ticket">Download Ticket</button>
+                                <button class="cancel-booking">Cancel</button>
+                            </div>
+                        </div>
+                        <div class="booking-item">
+                            <div class="booking-details">
+                                <h3>Movie Title 2</h3>
+                                <p>Theater: INOX</p>
+                                <p>Date: 20 Dec 2023 | Time: 6:00 PM</p>
+                                <p>Seats: B3, B4</p>
+                            </div>
+                            <div class="booking-actions">
+                                <button class="download-ticket">Download Ticket</button>
+                                <button class="cancel-booking">Cancel</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="favorites" class="content-section">
+                    <h2>My Favorites</h2>
+                    <div class="favorites-grid">
+                        <div class="favorite-movie">
+                            <img src="https://via.placeholder.com/150x225" alt="Favorite Movie 1">
+                            <h4>Movie Title 1</h4>
+                            <button class="remove-favorite">Remove</button>
+                        </div>
+                        <div class="favorite-movie">
+                            <img src="https://via.placeholder.com/150x225" alt="Favorite Movie 2">
+                            <h4>Movie Title 2</h4>
+                            <button class="remove-favorite">Remove</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="settings" class="content-section">
+                    <h2>Settings</h2>
+                    <form class="settings-form">
+                        <div class="form-group">
+                            <label for="notifications">Email Notifications</label>
+                            <input type="checkbox" id="notifications" checked>
+                        </div>
+                        <div class="form-group">
+                            <label for="language">Preferred Language</label>
+                            <select id="language">
+                                <option value="en">English</option>
+                                <option value="hi">Hindi</option>
+                                <option value="te">Telugu</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="save-btn">Save Settings</button>
+                    </form>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Veer Cinema. All rights reserved.</p>
+    </footer>
+
+    <script src="../js/account.js"></script>
+</body>
+</html>

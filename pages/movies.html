@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies - BookMyShow Clone</title>
+    <link rel="stylesheet" href="../css/movies/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Veer Cinema</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="booking.html">Book Tickets</a></li>
+                <li><a href="account.html">Account</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+        <div class="search">
+            <input type="text" placeholder="Search for movies...">
+            <button>Search</button>
+        </div>
+    </header>
+
+    <main>
+        <aside class="filters">
+            <h3>Filters</h3>
+            <div class="filter-group">
+                <h4>Genre</h4>
+                <label><input type="checkbox" value="action"> Action</label>
+                <label><input type="checkbox" value="comedy"> Comedy</label>
+                <label><input type="checkbox" value="drama"> Drama</label>
+                <label><input type="checkbox" value="horror"> Horror</label>
+                <label><input type="checkbox" value="romance"> Romance</label>
+            </div>
+            <div class="filter-group">
+                <h4>Language</h4>
+                <label><input type="checkbox" value="english"> English</label>
+                <label><input type="checkbox" value="hindi"> Hindi</label>
+                <label><input type="checkbox" value="tamil"> Tamil</label>
+                <label><input type="checkbox" value="telugu"> Telugu</label>
+            </div>
+            <div class="filter-group">
+                <h4>Rating</h4>
+                <label><input type="radio" name="rating" value="all"> All</label>
+                <label><input type="radio" name="rating" value="4+"> 4+</label>
+                <label><input type="radio" name="rating" value="3+"> 3+</label>
+            </div>
+            <button id="apply-filters">Apply Filters</button>
+        </aside>
+
+        <section class="movie-listings">
+            <div class="sort-options">
+                <label for="sort-by">Sort by:</label>
+                <select id="sort-by">
+                    <option value="popularity">Popularity</option>
+                    <option value="rating">Rating</option>
+                    <option value="release-date">Release Date</option>
+                </select>
+            </div>
+
+            <div class="movie-grid">
+                <div class="movie-card">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNTM4NjIxNmEtYWE5NS00NDczLTkyNWQtYThhNmQyZGQzMjM0XkEyXkFqcGdeQXVyODk4OTc3MTY@._V1_.jpg" alt="Joker">
+                    <h4>Joker</h4>
+                    <p>Genre: Crime, Drama, Thriller | Language: English</p>
+                    <p>Rating: 8.4/10</p>
+                    <a href="movie-details.html">View Details</a>
+                </div>
+                <div class="movie-card">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMjMxNjY2MDU1OV5BMl5BanBnXkFtZTgwNzY1MTUwNzM@._V1_.jpg" alt="Avengers: Endgame">
+                    <h4>Avengers: Endgame</h4>
+                    <p>Genre: Action, Adventure, Drama | Language: English</p>
+                    <p>Rating: 8.4/10</p>
+                    <a href="movie-details.html">View Details</a>
+                </div>
+                <div class="movie-card">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMTc5MDE2ODcwNV5BMl5BanBnXkFtZTgwMzI2NzQ2NzM@._V1_.jpg" alt="Wonder Woman">
+                    <h4>Wonder Woman</h4>
+                    <p>Genre: Action, Adventure, Fantasy | Language: English</p>
+                    <p>Rating: 7.4/10</p>
+                    <a href="movie-details.html">View Details</a>
+                </div>
+                <div class="movie-card">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMjIwMjE1Nzc4NV5BMl5BanBnXkFtZTgwNDg4OTA1NzM@._V1_.jpg" alt="Black Panther">
+                    <h4>Black Panther</h4>
+                    <p>Genre: Action, Adventure, Sci-Fi | Language: English</p>
+                    <p>Rating: 7.3/10</p>
+                    <a href="movie-details.html">View Details</a>
+                </div>
+                <div class="movie-card">
+                    <img src="https://m.media-amazon.com/images/M/MV5BZWMyYzFjYTYtNTRjYi00OGExLWE2YzgtOGRmYjAxZTU3NzBiXkEyXkFqcGdeQXVyMzQ0MzA0NTM@._V1_.jpg" alt="Spider-Man: No Way Home">
+                    <h4>Spider-Man: No Way Home</h4>
+                    <p>Genre: Action, Adventure, Sci-Fi | Language: English</p>
+                    <p>Rating: 8.2/10</p>
+                    <a href="movie-details.html">View Details</a>
+                </div>
+                <div class="movie-card">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_.jpg" alt="The Dark Knight">
+                    <h4>The Dark Knight</h4>
+                    <p>Genre: Action, Crime, Drama | Language: English</p>
+                    <p>Rating: 9.0/10</p>
+                    <a href="movie-details.html">View Details</a>
+                </div>
+            </div>
+
+            <div class="pagination">
+                <button class="prev">Previous</button>
+                <span>Page 1 of 10</span>
+                <button class="next">Next</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Veer Cinema. All rights reserved.</p>
+    </footer>
+
+    <script src="../js/movies.js"></script>
+</body>
+</html>

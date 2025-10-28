@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Details - BookMyShow Clone</title>
+    <link rel="stylesheet" href="../css/movies/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Veer Cinema</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="booking.html">Book Tickets</a></li>
+                <li><a href="account.html">Account</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+        <div class="search">
+            <input type="text" placeholder="Search for movies...">
+            <button>Search</button>
+        </div>
+    </header>
+
+    <main>
+        <div class="movie-details">
+            <div class="movie-poster">
+                <img src="https://via.placeholder.com/300x450" alt="Movie Poster">
+            </div>
+            <div class="movie-info">
+                <h1>Movie Title</h1>
+                <div class="movie-meta">
+                    <span class="rating">⭐ 4.5/5</span>
+                    <span class="genre">Action, Adventure</span>
+                    <span class="duration">2h 30m</span>
+                    <span class="language">English</span>
+                </div>
+                <p class="description">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                </p>
+                <div class="cast-crew">
+                    <h3>Cast & Crew</h3>
+                    <p><strong>Director:</strong> John Doe</p>
+                    <p><strong>Cast:</strong> Actor 1, Actor 2, Actor 3</p>
+                </div>
+                <div class="trailer">
+                    <h3>Trailer</h3>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+
+        <section class="showtimes">
+            <h2>Select Showtime</h2>
+            <div class="theater-selection">
+                <label for="theater-select">Select Theater:</label>
+                <select id="theater-select">
+                    <option value="">Choose a theater</option>
+                    <option value="theater1">PVR Cinemas</option>
+                    <option value="theater2">INOX</option>
+                    <option value="theater3">Cinepolis</option>
+                </select>
+            </div>
+            <div class="date-selection">
+                <button class="date-btn active">Today</button>
+                <button class="date-btn">Tomorrow</button>
+                <button class="date-btn">Day After</button>
+            </div>
+            <div class="showtime-grid">
+                <div class="showtime-slot">
+                    <span class="time">10:00 AM</span>
+                    <span class="format">2D</span>
+                    <button class="book-btn">₹150</button>
+                </div>
+                <div class="showtime-slot">
+                    <span class="time">1:30 PM</span>
+                    <span class="format">3D</span>
+                    <button class="book-btn">₹200</button>
+                </div>
+                <div class="showtime-slot">
+                    <span class="time">5:00 PM</span>
+                    <span class="format">2D</span>
+                    <button class="book-btn">₹150</button>
+                </div>
+                <div class="showtime-slot">
+                    <span class="time">8:30 PM</span>
+                    <span class="format">IMAX</span>
+                    <button class="book-btn">₹300</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="reviews">
+            <h2>User Reviews</h2>
+            <div class="review">
+                <div class="review-header">
+                    <span class="reviewer">John Doe</span>
+                    <span class="review-rating">⭐⭐⭐⭐⭐</span>
+                </div>
+                <p class="review-text">Great movie! Highly recommended.</p>
+            </div>
+            <div class="review">
+                <div class="review-header">
+                    <span class="reviewer">Jane Smith</span>
+                    <span class="review-rating">⭐⭐⭐⭐</span>
+                </div>
+                <p class="review-text">Good action sequences, but plot could be better.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Veer Cinema. All rights reserved.</p>
+    </footer>
+
+    <script src="../js/movie-details.js"></script>
+</body>
+</html>
